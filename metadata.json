@@ -1,0 +1,6 @@
+{
+  "name": "Product Designer Portfolio",
+  "description": "A modern, single-page personal portfolio website for a UI/UX or Product Designer featuring interactive service mockups, a professional timeline, filterable projects, testimonials, and a custom scrolling marquee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
